@@ -1,3 +1,22 @@
+.header {
+box-sizing: border-box;
+display: inline-flex;
+height: 98px;
+padding: 34px 378.5px;
+justify-content: center;
+align-items: center;
+background: var(--Neutral-Colors-Color-400, #F2F1FA);
+color: var(--Neutral-Colors-Text-Gray, #9795B5);
+font-feature-settings: 'liga' off, 'clig' off;
+
+/* Body/Default */
+font-family: "DM Sans";
+font-size: 18px;
+font-style: normal;
+font-weight: 400;
+line-height: 30px; /* 166.667% */
+}
+
 .navbar {
 background-color: Neutral Colors/White;
 box-sizing: border-box;
