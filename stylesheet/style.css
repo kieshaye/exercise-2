@@ -1,7 +1,16 @@
 .navbar {
-background-color: aquamarine;
+background-color: Neutral Colors/White;
 box-sizing: border-box;
 width: 1440px;
 height: 110px;
 flex-shrink: 0;
+}
+
+.logo {
+color: #5D5A88;
+display: flex;
+width: 261.314px;
+justify-content: center;
+align-items: flex-end;
+gap: 13.604px;
 }
