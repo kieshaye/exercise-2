@@ -1,0 +1,6 @@
+.navbar {
+background-color: aquamarine;
+width: 1440px;
+height: 110px;
+flex-shrink: 0;
+}
