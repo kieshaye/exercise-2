@@ -38,4 +38,11 @@ white;
         background: #BBB500;
       }
     }
+
+    &-danger {
+      background: #E60801;
+      &:hover {
+        background: #770400;
+      }
+    }
   }

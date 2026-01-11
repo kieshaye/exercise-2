@@ -27,4 +27,10 @@
 }
 .msg-warning:hover {
   background: #BBB500;
+}
+.msg-danger {
+  background: #E60801;
+}
+.msg-danger:hover {
+  background: #770400;
 }/*# sourceMappingURL=style.css.map */
