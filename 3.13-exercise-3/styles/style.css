@@ -21,4 +21,10 @@
 }
 .msg-info:hover {
   background: #1a5353;
+}
+.msg-warning {
+  background: #E5DC00;
+}
+.msg-warning:hover {
+  background: #BBB500;
 }/*# sourceMappingURL=style.css.map */

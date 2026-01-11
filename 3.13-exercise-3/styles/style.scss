@@ -31,4 +31,11 @@ white;
       background: #1a5353;
     }
     }
+
+    &-warning {
+      background: #E5DC00;
+      &:hover {
+        background: #BBB500;
+      }
+    }
   }
