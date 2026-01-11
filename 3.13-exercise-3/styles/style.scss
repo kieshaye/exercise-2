@@ -21,3 +21,14 @@ white;
   }
 
   }
+
+  .msg {
+    @include msg;
+
+    &-info {
+    background: #33a2a2;
+    &:hover {
+      background: #1a5353;
+    }
+    }
+  }
