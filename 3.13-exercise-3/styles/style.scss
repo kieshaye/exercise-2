@@ -1,3 +1,4 @@
+$primary-color: #000;
 @mixin msg($col: #888) {
     border: 1px solid 
 #ddd;
@@ -34,6 +35,7 @@ white;
 
     &-warning {
       background: #E5DC00;
+      color: $primary-color;
       &:hover {
         background: #BBB500;
       }

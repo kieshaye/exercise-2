@@ -24,6 +24,7 @@
 }
 .msg-warning {
   background: #E5DC00;
+  color: #000;
 }
 .msg-warning:hover {
   background: #BBB500;
