@@ -9,28 +9,23 @@
      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css" />
     <!-- Add your JavaScript library links here -->
      <script src="https://code.jquery.com/jquery-3.7.1.js"></script>
-     <script>
-$( "#right" ).on( "click", function() {
-  $( ".wizard" ).animate({ "left": "+=50px" }, "slow" );
-});
- 
-$( "#left" ).on( "click", function(){
-  $( ".wizard" ).animate({ "left": "-=50px" }, "slow" );
-});
-</script>
+    <link rel="stylesheet" href="https://unpkg.com/aos@next/dist/aos.css" />
 
+     <!-- functions for wizard animation -->
 </head>
+
+
 <body>
     <section id="image-movement">
         <h2>Section 1: Image Movement</h2>
         <!-- Add your image and buttons here -->
          <div class="wizard">
             <img src="media/a787bc88ea9d0bd3c695368d8fe1561d.jpg" alt="Wizard at the desktop">
-        </div>
          <button id="up">Up</button>
          <button id="down">Down</button>
          <button id="left">Left</button>
          <button id="right">Right</button>
+         </div>
     </section>
 
     <section id="interactive-trivia">
@@ -48,15 +43,31 @@ $( "#left" ).on( "click", function(){
     <section id="scroll-activated-image">
         <h2>Section 3: Scroll-Activated Image Movement</h2>
         <!-- Add your scroll-activated image here -->
-         <img src="media/30e2af733e424c9d549f1a372bb1fc92.jpg" width="350px" alt="Smiley face section at a thrift store">
+        <div data-aos="flip-left"></div>
+        <img src="media/30e2af733e424c9d549f1a372bb1fc92.jpg" width="350px" alt="Smiley face section at a thrift store">
     </section>
 
     <section id="choose-your-own-adventure">
         <h2>Section 4: Choose-Your-Own-Adventure</h2>
         <!-- This is your creative space! -->
-         <img src="media/8dfd8d538cafc50d834808b4139b4a92.jpg" width="350px" alt="alien graphic" class="alien">
+         <img class="animate__animated animate__infinite animate__bounceOutUp alien" src="media/8dfd8d538cafc50d834808b4139b4a92.jpg" width="350px" alt="alien graphic">
+         
     </section>
 
     <!-- Remember to add your JavaScript file link here if you create one -->
+  <script>
+    AOS.init();
+  </script>
+
+    <script>
+$( "#right" ).on( "click", function() {
+$( ".wizard" ).animate({ "left": "+=50px" }, "slow" );
+});
+
+$( "#left" ).on( "click", function(){
+$( ".wizard" ).animate({ "left": "-=50px" }, "slow" );
+});
+</script>
+
 </body>
 </html>
