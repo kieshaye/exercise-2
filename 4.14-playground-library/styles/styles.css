@@ -22,5 +22,17 @@ h2 {
 #333;
 }
 
-
+.alien {
+    --animate-duration: 7s;
+}
 /* Add specific styles for your sections, images, buttons, etc., here */
+
+button {
+    background-color: #E2F7FF;
+    border-radius: 10%;
+    font-family: monospace;
+}
+
+button:hover {
+    background-color: #BDCED4;
+}
