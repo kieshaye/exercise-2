@@ -9,6 +9,11 @@
 
 <body class="mt-4 mb-4">
     <section class="container-sm mt-4 mb-4">
+        <nav aria-label="breadcrumb">
+    <ol class="breadcrumb">
+    <li class="breadcrumb-item active" aria-current="page">Home</li>
+    </ol>
+</nav>
     <div class="row">
     <p class="display-3 fw-normal bg-info text-white">The Snowy Owl</p>
     <p class="h4 bg-info text-white">A Brief Summary</p>
@@ -45,31 +50,36 @@
     <section class="container-sm mt-4 mb-4">
     <div class="row gx-4 gy-4">
     <p class="h4 bg-info text-white">Photographs</p>
-    <div class="col-md-6">
-    <img src="media/0219-Q40A9816-1.jpg" alt="snowy owl" class="w-100">
+    <div class="col-md-6 card">
+    <img src="media/0219-Q40A9816-1.jpg" alt="snowy owl" class="w-100 card-img-top">
     </div>
-    <div class="col-md-6">
-    <img src="media/0221-Q40A0068-1.jpg" alt="snowy owl" class="w-100">
+    <div class="col-md-6 card">
+    <button type="button" class="btn btn-secondary" data-bs-toggle="tooltip" data-bs-placement="top" title="Tooltip on top">
+    Snowy owl with a partridge in its claws.
+</button>
+    <img src="media/0221-Q40A0068-1.jpg" alt="snowy owl" class="w-100 card-img-top">
     </div>
-    <div class="col-md-6">
-    <img src="media/0222-Q40A0197-3-bs.jpg" alt="snowy owl" class="w-100">
+    <div class="col-md-6 card">
+    <img src="media/0222-Q40A0197-3-bs.jpg" alt="snowy owl" class="w-100 card-img-top">
     </div>
-    <div class="col-md-6">
-    <img src="media/Snowy-Owl_Shelley-Myke.jpg" alt="snowy owl" class="w-100">
+    <div class="col-md-6 card">
+    <img src="media/Snowy-Owl_Shelley-Myke.jpg" alt="snowy owl" class="w-100 card-img-top">
     </div>
     </div>
     </section>
 
 
     <section class="container-sm border border-4 rounded-5 mt-4 mt-4">
-    <div class="p-3">
-    <p class="h4 bg-info text-white">Sources</p>
-    <p>
-    <button class="btn btn-info"><a href="https://www.canadiannaturephotographer.com/luckyswedes.html">Photography Credit</a></button>
-    <button class="btn btn-info"><a href="https://en.wikipedia.org/wiki/Snowy_owl">Wikipedia article</a></button>
-    <button class="btn btn-info"><a href="https://www.hww.ca/wildlife/birds/snowy-owl/">Hinterland Who's Who</a></button>
-    </p>
-    </div>
+    <div class="p-3 dropdown bg-info text-white">
+    <button class="btn btn-secondary dropdown-toggle bg-info text-white" type="button" data-bs-toggle="dropdown">
+    Sources
+    </button>
+    <ul class="dropdown-menu bg-info text-white">
+    <li><a class="dropdown-item" href="https://en.wikipedia.org/wiki/Snowy_owl">Wikipedia</a></li>
+    <li><a class="dropdown-item" href="https://www.canadiannaturephotographer.com/luckyswedes.html">Photography Credits</a></li>
+    <li><a class="dropdown-item" href="https://www.hww.ca/wildlife/birds/snowy-owl/">Hinterland Who's Who</a></li>
+    </ul>
+</div>
     </section>
 
 
