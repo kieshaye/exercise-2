@@ -1,0 +1,137 @@
+.header {
+display: flex;
+width: 1440px;
+flex-direction: column;
+align-items: flex-start;
+gap: 10px;
+height: 120px;
+align-self: stretch;
+background: #A87C3C;
+box-sizing: border-box;
+}
+
+.nav {
+box-sizing: border-box;
+display: flex;
+width: 1440px;
+height: 120px;
+padding: 4px 22px;
+justify-content: space-between;
+align-items: center;
+position: absolute;
+border-radius: 0 0 6px 6px;
+background: #EF4B4D;
+
+.menu {
+box-sizing: border-box;
+display: flex;
+height: 37px;
+padding: 12px 13px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+flex: 1 0 0;
+border-radius: 6px;
+border: 1px solid #EF4B4D;
+background-color: #EF4B4D;
+color: #343434;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.about {
+box-sizing: border-box;
+display: flex;
+height: 37px;
+padding: 12px 13px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+flex: 1 0 0;
+border-radius: 6px;
+border: 1px solid #EF4B4D;
+background-color: #EF4B4D;
+color: #343434;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.catering {
+box-sizing: border-box;
+display: flex;
+height: 37px;
+padding: 12px 13px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+flex: 1 0 0;
+border-radius: 6px;
+border: 1px solid #EF4B4D;
+background-color: #EF4B4D;
+color: #343434;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.food {
+box-sizing: border-box;
+display: flex;
+height: 37px;
+padding: 12px 13px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+flex: 1 0 0;
+border-radius: 6px;
+border: 1px solid #EF4B4D;
+background-color: #EF4B4D;
+color: #343434;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.contact {
+box-sizing: border-box;
+display: flex;
+height: 37px;
+padding: 12px 13px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+flex: 1 0 0;
+border-radius: 6px;
+border: 1px solid #EF4B4D;
+background-color: #EF4B4D;
+color: #343434;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: normal;
+}
+
+.carticon {
+width: 72px;
+height: 72px;
+flex-shrink: 0;
+}
+
+}
+
+#site-search {
+display: flex;
+width: 360px;
+height: 30px;
+padding: 2px 58px 0 2px;
+align-items: end;
+border-radius: 6px;
+border: 1px solid #000;
+background: #F5F5F5;
+}
