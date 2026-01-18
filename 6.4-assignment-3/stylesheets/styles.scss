@@ -7,6 +7,7 @@ $button: #B3D65B;
 $card: #F5F5F5;
 $font: Arial;
 
+
 /*header, nav bar styling*/
 .header {
 display: flex;
@@ -46,7 +47,7 @@ border: 1px solid $nav-bar;
 background-color: $nav-bar;
 color: $text-color;
 font-family: $font;
-font-size: 24px;
+font-size: 1.5em;
 font-style: normal;
 font-weight: 600;
 line-height: normal;
