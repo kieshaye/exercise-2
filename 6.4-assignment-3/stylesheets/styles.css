@@ -1,3 +1,5 @@
+/*variable declarations*/
+/*header, nav bar styling*/
 .header {
   display: flex;
   width: 100%;
@@ -52,6 +54,7 @@
   height: 30px;
   padding: 2px 58px 0 2px;
   align-items: flex-end;
+  box-sizing: border-box;
   border-radius: 6px;
   border: 1px solid #000;
   background: #F5F5F5;
@@ -67,7 +70,9 @@
   justify-self: stretch;
 }
 
+/*body content*/
 .container {
+  box-sizing: border-box;
   display: grid;
   width: 1050px;
   height: 900px;
@@ -81,6 +86,7 @@
 }
 
 .container-3 {
+  box-sizing: border-box;
   display: grid;
   width: 1050px;
   height: 900px;
@@ -139,7 +145,11 @@ p {
   line-height: normal;
 }
 
-label {
+/*email field and label*/
+.email {
+  padding: 149px 3694px 351px 276px;
+}
+.email label {
   color: #000;
   text-align: center;
   font-family: Arial;
@@ -148,19 +158,18 @@ label {
   font-weight: 700;
   line-height: normal;
 }
-
-#email {
+.email #email {
   display: flex;
   width: 940px;
   height: 30px;
-  padding: 2px 638px 0 2px;
+  padding: 20px 638px 0 2px;
   align-items: center;
+  box-sizing: border-box;
   border-radius: 6px;
   border: 1px solid #000;
   background: #F5F5F5;
 }
-
-.submit {
+.email .submit {
   display: flex;
   width: 180px;
   height: 60px;
@@ -172,6 +181,7 @@ label {
   background: #B3D65B;
 }
 
+/*footer styling*/
 footer {
   display: flex;
   width: 100%;

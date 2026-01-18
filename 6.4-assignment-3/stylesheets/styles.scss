@@ -1,3 +1,4 @@
+/*variable declarations*/
 $nav-bar: #EF4B4D;
 $text-color: #343434;
 $header: #A87C3C;
@@ -6,7 +7,7 @@ $button: #B3D65B;
 $card: #F5F5F5;
 $font: Arial;
 
-
+/*header, nav bar styling*/
 .header {
 display: flex;
 width: 100%;
@@ -63,6 +64,7 @@ width: 360px;
 height: 30px;
 padding: 2px 58px 0 2px;
 align-items: flex-end;
+box-sizing: border-box;
 border-radius: 6px;
 border: 1px solid #000;
 background: $card;
@@ -79,8 +81,9 @@ grid-column: 1 / span 2;
 justify-self: stretch;
 }
 
-
+/*body content*/
 .container {
+box-sizing: border-box;
 display: grid;
 width: 1050px;
 height: 900px;
@@ -94,6 +97,7 @@ background: #F5F5F5;
 
 
 .container-3 {
+box-sizing: border-box;
 display: grid;
 width: 1050px;
 height: 900px;
@@ -158,6 +162,10 @@ font-weight: 600;
 line-height: normal;
 }
 
+/*email field and label*/
+.email {
+padding: 149px 3694px 351px 276px;
+
 
 label {
 color: #000;
@@ -173,8 +181,9 @@ line-height: normal;
 display: flex;
 width: 940px;
 height: 30px;
-padding: 2px 638px 0 2px;
+padding: 20px 638px 0 2px;
 align-items: center;
+box-sizing: border-box;
 border-radius: 6px;
 border: 1px solid #000;
 background: #F5F5F5;
@@ -191,8 +200,10 @@ gap: 10px;
 border-radius: 6px;
 background: $button;
 }
+}
 
 
+/*footer styling*/
 footer {
 display: flex;
 width: 100%;
