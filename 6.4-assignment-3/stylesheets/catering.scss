@@ -1,0 +1,75 @@
+/*variable declarations*/
+$nav-bar: #EF4B4D;
+$text-color: #343434;
+$header: #A87C3C;
+$footer: #774825;
+$button: #B3D65B;
+$card: #F5F5F5;
+$font: Arial;
+
+section {
+padding-left: 175px;
+padding-top: 334px;
+padding-right: 175px;
+}
+.catering-card {
+display: grid;
+width: 1172px;
+height: 584px;
+row-gap: 10px;
+column-gap: 10px;
+grid-template-rows: repeat(2, minmax(0, 1fr));
+grid-template-columns: repeat(3, minmax(0, 1fr));
+box-sizing: border-box;
+border-radius: 6px;
+background: $card;
+
+.img-1 {
+align-self: stretch;
+grid-row: 1 / span 1;
+grid-column: 1 / span 1;
+justify-self: stretch;
+}
+
+.img-2 {
+align-self: stretch;
+grid-row: 1 / span 1;
+grid-column: 2 / span 1;
+justify-self: stretch;
+}
+
+
+.img-3 {
+align-self: stretch;
+grid-row: 1 / span 1;
+grid-column: 3 / span 1;
+justify-self: stretch;
+}
+
+
+.text-content {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-self: stretch;
+grid-row: 2 / span 1;
+grid-column: 1 / span 3;
+justify-self: stretch;
+color: $text-color;
+font-family: $font;
+font-size: 1.75em;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+}
+
+
+}
+
+
+.catering-form {
+padding-left: 375px;
+padding-right: 375px;
+padding-top: 20px;
+padding-bottom: 420px;
+}

@@ -1,0 +1,286 @@
+/*variable declarations*/
+section {
+  padding: 334px 361px 334px 361px;
+}
+
+/*Menu styling*/
+.menu {
+  box-sizing: border-box;
+  display: grid;
+  width: 772px;
+  height: 550px;
+  row-gap: 10px;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+  grid-template-rows: repeat(8, minmax(0, 1fr));
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  border-radius: 6px;
+  background: #A87C3C;
+}
+.menu svg {
+  width: 62px;
+  align-self: stretch;
+  grid-row: 1/span 1;
+  grid-column: 4/span 1;
+  justify-self: start;
+  border-radius: 62px;
+}
+.menu .title {
+  align-self: stretch;
+  grid-row: 1/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 2em;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}
+.menu .item1 {
+  grid-row: 2/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 1em;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+.menu .item2 {
+  grid-row: 3/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 1em;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+.menu .item3 {
+  grid-row: 4/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 1em;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+.menu .item4 {
+  grid-row: 5/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 1em;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+.menu .item5 {
+  grid-row: 6/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 1em;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+.menu .item6 {
+  grid-row: 7/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 1em;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+.menu .item7 {
+  grid-row: 8/span 1;
+  grid-column: 1/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 1em;
+  font-style: normal;
+  font-weight: 800;
+  line-height: normal;
+}
+.menu .desc1 {
+  grid-row: 2/span 1;
+  grid-column: 2/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.menu .desc2 {
+  grid-row: 3/span 1;
+  grid-column: 2/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.menu .desc3 {
+  grid-row: 4/span 1;
+  grid-column: 2/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.menu .desc4 {
+  grid-row: 5/span 1;
+  grid-column: 2/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.menu .desc5 {
+  grid-row: 6/span 1;
+  grid-column: 2/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.menu .desc6 {
+  grid-row: 7/span 1;
+  grid-column: 2/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.menu .desc7 {
+  grid-row: 8/span 1;
+  grid-column: 2/span 1;
+  justify-self: stretch;
+  color: #F5F5F5;
+  font-family: Arial;
+  font-size: 0.75em;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+.menu .img-1 {
+  align-self: stretch;
+  grid-row: 2/span 1;
+  grid-column: 3/span 1;
+  justify-self: stretch;
+}
+.menu .img-2 {
+  align-self: stretch;
+  grid-row: 3/span 1;
+  grid-column: 3/span 1;
+  justify-self: stretch;
+}
+.menu .img-3 {
+  align-self: stretch;
+  grid-row: 4/span 1;
+  grid-column: 3/span 1;
+  justify-self: stretch;
+}
+.menu .img-4 {
+  align-self: stretch;
+  grid-row: 5/span 1;
+  grid-column: 3/span 1;
+  justify-self: stretch;
+}
+.menu .img-5 {
+  align-self: stretch;
+  grid-row: 6/span 1;
+  grid-column: 3/span 1;
+  justify-self: stretch;
+}
+.menu .img-6 {
+  align-self: stretch;
+  grid-row: 7/span 1;
+  grid-column: 3/span 1;
+  justify-self: stretch;
+}
+.menu .img-7 {
+  align-self: stretch;
+  grid-row: 8/span 1;
+  grid-column: 3/span 1;
+  justify-self: stretch;
+}
+.menu button {
+  display: flex;
+  width: 180px;
+  height: 60px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  border-radius: 6px;
+  background: #B3D65B;
+  color: #343434;
+  text-align: center;
+  font-family: #343434;
+  font-size: 1.25em;
+  font-style: normal;
+  font-weight: 600;
+  line-height: normal;
+}
+.menu .first {
+  gap: 10px;
+  grid-row: 2/span 1;
+  grid-column: 4/span 1;
+}
+.menu .second {
+  gap: 10px;
+  grid-row: 3/span 1;
+  grid-column: 4/span 1;
+}
+.menu .third {
+  gap: 10px;
+  grid-row: 4/span 1;
+  grid-column: 4/span 1;
+}
+.menu .fourth {
+  gap: 10px;
+  grid-row: 5/span 1;
+  grid-column: 4/span 1;
+}
+.menu .fifth {
+  gap: 10px;
+  grid-row: 6/span 1;
+  grid-column: 4/span 1;
+}
+.menu .sixth {
+  gap: 10px;
+  grid-row: 7/span 1;
+  grid-column: 4/span 1;
+}
+.menu .seventh {
+  gap: 10px;
+  grid-row: 8/span 1;
+  grid-column: 4/span 1;
+}/*# sourceMappingURL=menu.css.map */
