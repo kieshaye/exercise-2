@@ -1,0 +1,36 @@
+/*variable declarations*/
+section {
+  padding-left: 250px;
+  padding-right: 175px;
+  padding-bottom: 355px;
+  padding-top: 355px;
+}
+section div {
+  display: grid;
+  width: 1050px;
+  height: 736px;
+  row-gap: 10px;
+  -moz-column-gap: 10px;
+       column-gap: 10px;
+  grid-template-rows: repeat(2, minmax(0, 1fr));
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  border-radius: 6px;
+  background: #F5F5F5;
+}
+
+p {
+  display: flex;
+  height: 352px;
+  flex-direction: column;
+  justify-content: center;
+  align-self: MIN;
+  grid-row: 2/span 1;
+  grid-column: 1/span 3;
+  justify-self: stretch;
+  color: #343434;
+  font-family: Arial;
+  font-size: 2.25em;
+  font-style: normal;
+  font-weight: 700;
+  line-height: normal;
+}/*# sourceMappingURL=about.css.map */

@@ -1,0 +1,16 @@
+/*variable declarations*/
+section {
+  padding: 250px 100px 500px 100px;
+}
+
+div button {
+  display: flex;
+  width: 180px;
+  height: 60px;
+  padding: 10px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 6px;
+  background: #B3D65B;
+}/*# sourceMappingURL=contact.css.map */
