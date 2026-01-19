@@ -53,7 +53,7 @@ font-weight: 600;
 line-height: normal;
 }
 
-.carticon {
+.animate__animated.animate__flipOutY {
 width: 72px;
 height: 72px;
 flex-shrink: 0;
@@ -67,7 +67,7 @@ padding: 2px 58px 0 2px;
 align-items: flex-end;
 box-sizing: border-box;
 border-radius: 6px;
-border: 1px solid #000;
+border: 1px solid $text-color;
 background: $card;
 }
 }
@@ -82,32 +82,72 @@ grid-column: 1 / span 2;
 justify-self: stretch;
 }
 
+/*links*/
+a {
+color: $text-color;
+text-decoration: none;
+font-weight: 600;
+
+&:link {
+color: $text-color;
+font-weight: 600;
+text-decoration: none;
+}
+
+&:hover {
+color: $text-color;
+filter: drop-shadow(5px 5px 4px $text-color);
+text-decoration: none;
+}
+
+&:active {
+color: $text-color;
+box-shadow: inset;
+text-decoration: none;
+}
+
+}
+
+
+
 /*body content*/
+
+
+
+
+section {
+padding-left: 250px;
+padding-right: 175px;
+padding-bottom: 100px;
+padding-top: 150px;
+}
+
+
 .container {
 box-sizing: border-box;
 display: grid;
-width: 1050px;
+width: 700px;
 height: 900px;
 row-gap: 10px;
 column-gap: 10px;
 grid-template-rows: repeat(3, minmax(0, 1fr));
 grid-template-columns: repeat(2, minmax(0, 1fr));
 border-radius: 6px;
-background: #F5F5F5;
+background: $card;
 }
 
 
 .container-3 {
 box-sizing: border-box;
 display: grid;
-width: 1050px;
+width: 700px;
 height: 900px;
 row-gap: 10px;
 column-gap: 10px;
 grid-template-rows: repeat(1, minmax(0, 1fr));
 grid-template-columns: repeat(2, minmax(0, 1fr));
 border-radius: 6px;
-background: #F5F5F5;
+background: $card;
 
 .img-3 {
 align-self: stretch;
@@ -165,11 +205,11 @@ line-height: normal;
 
 /*email field and label*/
 .email {
-padding: 149px 3694px 351px 276px;
+
 
 
 label {
-color: #000;
+color: $text-color;
 text-align: center;
 font-family: $font;
 font-size: 30px;
@@ -186,8 +226,8 @@ padding: 20px 638px 0 2px;
 align-items: center;
 box-sizing: border-box;
 border-radius: 6px;
-border: 1px solid #000;
-background: #F5F5F5;
+border: 1px solid $text-color;
+background: $card;
 }
 
 .submit {
