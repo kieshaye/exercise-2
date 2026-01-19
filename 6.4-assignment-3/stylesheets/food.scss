@@ -1,0 +1,62 @@
+/*variable declarations*/
+$nav-bar: #EF4B4D;
+$text-color: #343434;
+$header: #A87C3C;
+$footer: #774825;
+$button: #B3D65B;
+$card: #F5F5F5;
+$font: Arial;
+
+
+
+.section1 {
+padding-left: 250px;
+padding-right: 175px;
+padding-bottom: 100px;
+padding-top: 355px;
+}
+
+
+.food-truck {
+display: grid;
+width: 1050px;
+height: 500px;
+row-gap: 10px;
+column-gap: 10px;
+grid-template-rows: repeat(2, minmax(0, 1fr));
+grid-template-columns: repeat(3, minmax(0, 1fr));
+border-radius: 6px;
+background: $card;
+
+p {
+display: flex;
+flex-direction: column;
+justify-content: center;
+align-self: stretch;
+grid-row: 2 / span 1;
+grid-column: 1 / span 3;
+justify-self: stretch;
+color: $text-color;
+font-family: $font;
+font-size: 1.25em;
+font-style: normal;
+font-weight: 700;
+line-height: normal;
+}
+}
+
+
+div {
+padding: 100px 100px 5px 100px;
+button {
+display: flex;
+width: 180px;
+height: 60px;
+padding: 10px;
+justify-content: center;
+align-items: center;
+gap: 10px;
+border-radius: 6px;
+background: #B3D65B;
+}
+}
